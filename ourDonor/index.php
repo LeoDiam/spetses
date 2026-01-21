@@ -24,7 +24,7 @@ if ($_SESSION["language"] == 'greek') {
             ["2️⃣ Προστάτες των Γατών 🛡️", "101€ – 500€", "Στηρίζουν σταθερά τη σίτιση και την περίθαλψη αδέσποτων."],
             ["3️⃣ Χορηγοί Ευζωίας 🌿", "501€ – 1.000€", "Καλύπτουν σημαντικά ιατρικά έξοδα, στειρώσεις και εμβολιασμούς."],
             ["4️⃣ Κύριοι Δωρητές 🌟", "1.001€ – 5.000€", "Χρηματοδοτούν ολοκληρωμένα προγράμματα φροντίδας."],
-            ["6️⃣ Χρυσοί Χορηγοί ✨", "10.001€+", "Οι πιο ισχυροί υποστηρικτές μας, που καθορίζουν με τη γενναιοδωρία τους το μέλλον της δομής."],
+            ["5️⃣ Χρυσοί Χορηγοί ✨", "10.001€+", "Οι πιο ισχυροί υποστηρικτές μας, που καθορίζουν με τη γενναιοδωρία τους το μέλλον της δομής."],
             ["7️⃣ Ιδρυτικός Ευεργέτης 🏛️", "30.000€+ (μοναδική κατηγορία)", "Ο τίτλος που αποδίδεται μόνο μία φορά, σε έναν άνθρωπο που άλλαξε για πάντα την ιστορία μας."]
         ],
         'founderTitle' => "Ιδρυτικός Ευεργέτης 🏛️",
@@ -52,7 +52,7 @@ if ($_SESSION["language"] == 'greek') {
             ["2️⃣ Cat Guardians 🛡️", "€101 – €500", "Consistent supporters of feeding and basic care for strays."],
             ["3️⃣ Welfare Sponsors 🌿", "€501 – €1,000", "Covering major medical expenses, neutering and vaccinations."],
             ["4️⃣ Major Donors 🌟", "€1,001 – €5,000", "Funding complete animal welfare programs."],
-            ["6️⃣ Golden Sponsors ✨", "€10,001+", "Our most impactful supporters, shaping the future of our shelter through their generosity."],
+            ["5️⃣ Golden Sponsors ✨", "€10,001+", "Our most impactful supporters, shaping the future of our shelter through their generosity."],
             ["7️⃣ Founding Benefactor 🏛️", "€30,000+ (unique title)", "Awarded only once to the person who transformed our story forever."]
         ],
         'founderTitle' => "Founding Benefactor 🏛️",
@@ -209,13 +209,13 @@ navbar($t['titlePage'], $str, $metaArray);
 
     <div class="sectionDivider"></div>
 
-    <!-- Category 6: Χρυσοί Χορηγοί -->
-    <section id="category6" style="background: linear-gradient(135deg, #2D358F 0%, #2DB2D2 100%); padding: 80px 0; position: relative; overflow: hidden;">
+    <!-- Category 5: Χρυσοί Χορηγοί -->
+    <section id="category5" style="background: linear-gradient(135deg, #2D358F 0%, #2DB2D2 100%); padding: 80px 0; position: relative; overflow: hidden;">
         <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url('../assets/images/home/two-foots.png') repeat; opacity: 0.05;"></div>
         <div class="container" style="position: relative; z-index: 1;">
             <div class="row">
                 <div class="col-12 text-center mb-4">
-                    <h2 style="color: white; font-weight: 800; font-size: 2.5rem;">6️⃣ Χρυσοί Χορηγοί ✨</h2>
+                    <h2 style="color: white; font-weight: 800; font-size: 2.5rem;">5️⃣ Χρυσοί Χορηγοί ✨</h2>
                     <p style="color: rgba(255,255,255,0.9); max-width: 700px; margin: 20px auto; font-size: 1.1rem;">Οι πιο ισχυροί υποστηρικτές μας, που καθορίζουν με τη γενναιοδωρία τους το μέλλον της δομής.</p>
                 </div>
                 <div class="col-12" style="padding: 50px; background: white; border-radius: 25px; box-shadow: 0 15px 50px rgba(0,0,0,0.2);">

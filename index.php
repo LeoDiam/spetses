@@ -435,7 +435,7 @@ navbar($titlePage, $str);
                                 </a>
                             </div>
                             <div class="col-md-6 mb-3">
-                                <a href="./ourDonor#category6" style="text-decoration: none; display: block;">
+                                <a href="./ourDonor#category5" style="text-decoration: none; display: block;">
                                     <div style="background: white; padding: 25px; border-radius: 15px; height: 100%; box-shadow: 0 5px 20px rgba(0,0,0,0.15); transition: all 0.3s ease; cursor: pointer; border-left: 4px solid #2DB2D2;" onmouseover="this.style.transform='translateY(-5px) scale(1.02)'; this.style.boxShadow='0 10px 30px rgba(45, 178, 210, 0.25)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 5px 20px rgba(0,0,0,0.15)';">
                                         <p style="color: #2D358F; font-weight: 700; font-size: 1.1rem; margin: 0;">6️⃣ <?= $supportCategory6 ?></p>
                                     </div>
